@@ -1,84 +1,231 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
 
+```
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
 
-<title>Projects</title>
+<title>Projects | Vatsala S Pujar</title>
 
-<meta name="description" content="Portfolio Projects">
+<meta name="description"
+    content="Engineering, programming, IoT and web development projects by Vatsala S Pujar.">
+
+<meta name="author" content="Vatsala S Pujar">
 
 <link rel="stylesheet" href="style.css">
+```
 
 </head>
 
 <body>
 
-<header>
+<header class="site-header">
 
-<h1>Projects</h1>
+```
+<div class="container header-container">
 
-<nav aria-label="Main Navigation">
+    <a href="index.html" class="logo">
+        Vatsala S Pujar
+    </a>
 
-<ul>
+    <nav aria-label="Main navigation">
 
-<li><a href="index.html">Home</a></li>
+        <ul class="nav-list">
 
-<li><a href="about.html">About</a></li>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
 
-<li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
 
-<li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="projects.html" aria-current="page">
+                    Projects
+                </a>
+            </li>
 
-</ul>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
 
-</nav>
+        </ul>
+
+    </nav>
+
+    <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Toggle dark mode">
+        🌙
+    </button>
+
+</div>
+```
 
 </header>
 
 <main>
 
-<section>
+```
+<section class="page-header">
 
-<h2>My Projects</h2>
+    <div class="container">
 
-<article>
+        <p class="section-label">PORTFOLIO</p>
 
-<h3>Portfolio Website</h3>
+        <h1>My Projects</h1>
 
-<p>Responsive portfolio developed using HTML5 and CSS3.</p>
+        <p>
+            A selection of my academic and technical projects.
+        </p>
 
-</article>
-
-<article>
-
-<h3>Calculator</h3>
-
-<p>Simple calculator using HTML, CSS and JavaScript.</p>
-
-</article>
-
-<article>
-
-<h3>Weather App</h3>
-
-<p>Weather forecasting application using API.</p>
-
-</article>
+    </div>
 
 </section>
 
+
+<section class="projects-section">
+
+    <div class="container">
+
+        <p class="section-label">FEATURED WORK</p>
+
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+
+
+            <article class="project-card">
+
+                <span class="project-number">01</span>
+
+                <h3>
+                    Smart Home Energy Management System
+                </h3>
+
+                <p>
+                    An IoT-based system designed to monitor
+                    and manage household electrical energy
+                    consumption.
+                </p>
+
+                <div class="technology-list">
+
+                    <span>Arduino</span>
+                    <span>IoT</span>
+                    <span>Sensors</span>
+
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <span class="project-number">02</span>
+
+                <h3>
+                    Smart Home Security System
+                </h3>
+
+                <p>
+                    A security system using RFID authentication,
+                    GSM communication, LCD display and an alarm
+                    system.
+                </p>
+
+                <div class="technology-list">
+
+                    <span>Arduino</span>
+                    <span>RFID</span>
+                    <span>GSM</span>
+
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <span class="project-number">03</span>
+
+                <h3>
+                    Transmission Line Fault Detection
+                </h3>
+
+                <p>
+                    A project focused on detecting and locating
+                    transmission line faults using monitoring
+                    and IoT technologies.
+                </p>
+
+                <div class="technology-list">
+
+                    <span>ESP32</span>
+                    <span>IoT</span>
+                    <span>Sensors</span>
+
+                </div>
+
+            </article>
+
+
+            <article class="project-card">
+
+                <span class="project-number">04</span>
+
+                <h3>
+                    Personal Portfolio Website
+                </h3>
+
+                <p>
+                    A responsive portfolio website developed
+                    using semantic HTML5 and advanced CSS3
+                    architecture.
+                </p>
+
+                <div class="technology-list">
+
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+```
+
 </main>
 
-<footer>
+<footer class="site-footer">
 
-<p>&copy; 2026</p>
+```
+<div class="container">
+
+    <p>
+        &copy; 2026 Vatsala S Pujar. All rights reserved.
+    </p>
+
+</div>
+```
 
 </footer>
 
-</body>
+<script src="script.js"></script>
 
+</body>
 </html>

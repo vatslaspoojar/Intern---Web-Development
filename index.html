@@ -1,97 +1,178 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Vatsala S Pujar | Portfolio</title>
+```
+<title>Vatsala S Pujar | Portfolio</title>
 
-    <meta name="description"
-        content="Portfolio of Vatsala S Pujar, Electrical and Electronics Engineering student and Web Development Intern.">
+<meta name="description"
+    content="Personal portfolio of Vatsala S Pujar showcasing skills, projects and education.">
 
-    <meta name="keywords"
-        content="Portfolio, HTML5, CSS3, Accessibility, Web Developer, EEE Student">
+<meta name="author" content="Vatsala S Pujar">
 
-    <meta name="author" content="Vatsala S Pujar">
+<link rel="stylesheet" href="style.css">
+```
 
-    <meta name="robots" content="index,follow">
-
-    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<a href="#main-content" class="skip-link">Skip to Main Content</a>
+<header class="site-header">
 
-<header>
+```
+<div class="container header-container">
 
-<h1>Vatsala S Pujar</h1>
+    <a href="index.html" class="logo">
+        Vatsala S Pujar
+    </a>
 
-<p>EEE Student | Web Developer</p>
+    <nav aria-label="Main navigation">
 
-<nav aria-label="Main Navigation">
+        <ul class="nav-list">
 
-<ul>
+            <li>
+                <a href="index.html" aria-current="page">Home</a>
+            </li>
 
-<li><a href="index.html" aria-current="page">Home</a></li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
 
-<li><a href="about.html">About</a></li>
+            <li>
+                <a href="projects.html">Projects</a>
+            </li>
 
-<li><a href="projects.html">Projects</a></li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
 
-<li><a href="contact.html">Contact</a></li>
+        </ul>
 
-</ul>
+    </nav>
 
-</nav>
+    <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Toggle dark mode">
+        🌙
+    </button>
+
+</div>
+```
 
 </header>
 
-<main id="main-content">
+<main>
 
-<section>
+```
+<section class="hero">
 
-<h2>Welcome</h2>
+    <div class="container hero-grid">
 
-<p>
+        <div class="hero-content">
 
-Welcome to my personal portfolio website.
+            <p class="intro">Hello, I'm</p>
 
-I am passionate about Web Development and Electrical Engineering.
+            <h1>Vatsala S Pujar</h1>
 
-</p>
+            <p class="hero-text">
+                Electrical and Electronics Engineering student
+                interested in programming, web development,
+                embedded systems and modern technology.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="projects.html" class="button">
+                    View Projects
+                </a>
+
+                <a href="contact.html" class="button secondary-button">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
 
-<section>
 
-<h2>Skills</h2>
+<section class="about-preview">
 
-<ul>
+    <div class="container two-column">
 
-<li>HTML5</li>
+        <div>
+            <p class="section-label">ABOUT ME</p>
+            <h2>Building skills through technology</h2>
+        </div>
 
-<li>CSS3</li>
+        <div>
+            <p>
+                I am an engineering student passionate about
+                developing technical skills in programming,
+                web development, embedded systems and electrical
+                engineering.
+            </p>
 
-<li>JavaScript</li>
+            <a href="about.html" class="text-link">
+                Learn More →
+            </a>
+        </div>
 
-<li>Python</li>
-
-<li>C Programming</li>
-
-</ul>
+    </div>
 
 </section>
+
+
+<section class="skills">
+
+    <div class="container">
+
+        <p class="section-label">MY SKILLS</p>
+
+        <h2>Technical Skills</h2>
+
+        <ul class="skills-list">
+
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>C Programming</li>
+            <li>Python</li>
+            <li>Git & GitHub</li>
+            <li>Embedded Systems</li>
+
+        </ul>
+
+    </div>
+
+</section>
+```
 
 </main>
 
-<footer>
+<footer class="site-footer">
 
-<p>&copy; 2026 Vatsala S Pujar. All Rights Reserved.</p>
+```
+<div class="container">
+
+    <p>
+        &copy; 2026 Vatsala S Pujar. All rights reserved.
+    </p>
+
+</div>
+```
 
 </footer>
 
-</body>
+<script src="script.js"></script>
 
+</body>
 </html>

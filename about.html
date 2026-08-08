@@ -1,74 +1,214 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
 
+```
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
 
-<title>About | Portfolio</title>
+<title>About | Vatsala S Pujar</title>
 
-<meta name="description" content="About Vatsala S Pujar">
+<meta name="description"
+    content="About Vatsala S Pujar and her education, skills and career interests.">
+
+<meta name="author" content="Vatsala S Pujar">
 
 <link rel="stylesheet" href="style.css">
+```
 
 </head>
 
 <body>
 
-<header>
+<header class="site-header">
 
-<h1>About Me</h1>
+```
+<div class="container header-container">
 
-<nav aria-label="Main Navigation">
+    <a href="index.html" class="logo">
+        Vatsala S Pujar
+    </a>
 
-<ul>
+    <nav aria-label="Main navigation">
 
-<li><a href="index.html">Home</a></li>
+        <ul class="nav-list">
 
-<li><a href="about.html" aria-current="page">About</a></li>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
 
-<li><a href="projects.html">Projects</a></li>
+            <li>
+                <a href="about.html" aria-current="page">
+                    About
+                </a>
+            </li>
 
-<li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="projects.html">Projects</a>
+            </li>
 
-</ul>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
 
-</nav>
+        </ul>
+
+    </nav>
+
+    <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Toggle dark mode">
+        🌙
+    </button>
+
+</div>
+```
 
 </header>
 
 <main>
 
-<article>
+```
+<section class="page-header">
 
-<h2>Biography</h2>
+    <div class="container">
 
-<p>
+        <p class="section-label">ABOUT</p>
 
-I am an Electrical and Electronics Engineering student with an interest in Web Development, Embedded Systems, and Programming.
+        <h1>About Me</h1>
 
-</p>
+        <p>
+            Learn more about my education, interests and goals.
+        </p>
 
-</article>
-
-<section>
-
-<h2>Education</h2>
-
-<p>B.E. in Electrical and Electronics Engineering</p>
+    </div>
 
 </section>
 
+
+<section class="content-section">
+
+    <div class="container two-column">
+
+        <div>
+
+            <p class="section-label">EDUCATION</p>
+
+            <h2>Engineering Student</h2>
+
+        </div>
+
+        <article class="card">
+
+            <h3>
+                Electrical and Electronics Engineering
+            </h3>
+
+            <p>
+                I am pursuing Electrical and Electronics Engineering
+                with an interest in electrical systems, electronics,
+                programming and modern technologies.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<section class="content-section alternate">
+
+    <div class="container">
+
+        <p class="section-label">INTERESTS</p>
+
+        <h2>Areas I Enjoy</h2>
+
+        <div class="interest-grid">
+
+            <article class="card">
+                <h3>Web Development</h3>
+                <p>
+                    Creating responsive and accessible websites
+                    using HTML, CSS and modern web technologies.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Programming</h3>
+                <p>
+                    Developing problem-solving skills using
+                    C, Python and other programming technologies.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Embedded Systems</h3>
+                <p>
+                    Exploring microcontrollers, sensors and
+                    hardware-based applications.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>IoT</h3>
+                <p>
+                    Learning how connected devices can be used
+                    to create practical engineering solutions.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="content-section">
+
+    <div class="container">
+
+        <p class="section-label">CAREER GOALS</p>
+
+        <h2>My Goal</h2>
+
+        <p class="large-text">
+            My goal is to continuously improve my technical
+            knowledge and build practical projects that combine
+            engineering concepts with software and modern
+            technologies.
+        </p>
+
+    </div>
+
+</section>
+```
+
 </main>
 
-<footer>
+<footer class="site-footer">
 
-<p>&copy; 2026</p>
+```
+<div class="container">
+
+    <p>
+        &copy; 2026 Vatsala S Pujar. All rights reserved.
+    </p>
+
+</div>
+```
 
 </footer>
 
-</body>
+<script src="script.js"></script>
 
+</body>
 </html>
