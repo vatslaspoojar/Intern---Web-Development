@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Weather Dashboard</title>
+    <title>ShopEasy | E-Commerce Store</title>
 
     <meta
         name="description"
-        content="Real-time Weather Dashboard using JavaScript Fetch API and async/await"
+        content="ShopEasy is a responsive e-commerce product catalog built with HTML, CSS and JavaScript."
     >
 
     <link rel="stylesheet" href="style.css">
@@ -16,105 +16,290 @@
 
 <body>
 
-    <main class="weather-app">
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav">
 
-        <section class="weather-container">
+            <a href="#home" class="logo" data-route="home">
+                ShopEasy
+            </a>
 
-            <header class="app-header">
-                <p class="subtitle">ASYNCHRONOUS JAVASCRIPT & RESTFUL APIs</p>
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="#home" data-route="home">Home</a>
+                <a href="#products" data-route="products">Products</a>
+                <a href="#about" data-route="about">About</a>
+                <a href="#contact" data-route="contact">Contact</a>
+            </nav>
 
-                <h1>Weather Dashboard</h1>
-
-                <p class="description">
-                    Search for a city to view current weather information.
-                </p>
-            </header>
-
-            <form id="searchForm" class="search-form">
-
-                <label for="cityInput" class="visually-hidden">
-                    Enter city name
-                </label>
-
-                <input
-                    type="text"
-                    id="cityInput"
-                    placeholder="Enter city name..."
-                    autocomplete="off"
-                    required
-                >
-
-                <button type="submit" id="searchButton">
-                    Search
-                </button>
-
-            </form>
-
-            <p id="statusMessage" class="status-message"></p>
-
-            <section
-                id="weatherCard"
-                class="weather-card hidden"
-                aria-live="polite"
+            <button
+                class="cart-button"
+                id="cartButton"
+                type="button"
+                aria-label="Shopping cart"
             >
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
 
-                <div class="location">
-                    <h2 id="cityName">City</h2>
-                    <p id="countryName">Country</p>
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="app">
+
+
+        <!-- HOME PAGE -->
+        <section class="page" id="homePage">
+
+            <div class="hero container">
+
+                <div class="hero-content">
+                    <p class="hero-small">WELCOME TO SHOPEASY</p>
+
+                    <h1>
+                        Find Products You
+                        <span>Love.</span>
+                    </h1>
+
+                    <p>
+                        Discover quality products at affordable prices.
+                        Browse our collection and find something perfect
+                        for you.
+                    </p>
+
+                    <a
+                        href="#products"
+                        class="primary-button"
+                        data-route="products"
+                    >
+                        Shop Now
+                    </a>
                 </div>
 
-                <div class="temperature">
-                    <span id="temperature">--</span>
-                    <span class="unit">°C</span>
+                <div class="hero-card">
+                    <div class="hero-icon">🛍️</div>
+                    <h2>Smart Shopping</h2>
+                    <p>Simple, fast and convenient.</p>
                 </div>
 
-                <p id="weatherDescription" class="weather-description">
-                    Weather
-                </p>
+            </div>
 
-                <div class="weather-details">
 
-                    <article class="weather-box">
-                        <span class="weather-icon">💧</span>
-                        <h3>Humidity</h3>
-                        <p>
-                            <span id="humidity">--</span>%
-                        </p>
-                    </article>
+            <section class="features container">
 
-                    <article class="weather-box">
-                        <span class="weather-icon">💨</span>
-                        <h3>Wind Speed</h3>
-                        <p>
-                            <span id="windSpeed">--</span> km/h
-                        </p>
-                    </article>
-
-                    <article class="weather-box">
-                        <span class="weather-icon">🌡️</span>
-                        <h3>Feels Like</h3>
-                        <p>
-                            <span id="feelsLike">--</span>°C
-                        </p>
-                    </article>
-
-                    <article class="weather-box">
-                        <span class="weather-icon">🧭</span>
-                        <h3>Wind Direction</h3>
-                        <p>
-                            <span id="windDirection">--</span>°
-                        </p>
-                    </article>
-
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick and reliable delivery.</p>
                 </div>
 
-                <p id="lastUpdated" class="last-updated"></p>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Shopping</h3>
+                    <p>Your shopping experience is safe.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Quality Products</h3>
+                    <p>Products selected with care.</p>
+                </div>
 
             </section>
 
         </section>
 
+
+        <!-- PRODUCTS PAGE -->
+        <section class="page hidden" id="productsPage">
+
+            <div class="container">
+
+                <div class="page-heading">
+                    <p>OUR COLLECTION</p>
+                    <h1>Products</h1>
+                    <span>Explore our latest products.</span>
+                </div>
+
+
+                <!-- SEARCH AND FILTER -->
+                <div class="controls">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search products..."
+                        aria-label="Search products"
+                    >
+
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="home">Home</option>
+                    </select>
+
+                </div>
+
+
+                <!-- PRODUCTS -->
+                <div
+                    class="products-grid"
+                    id="productsGrid"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT PAGE -->
+        <section class="page hidden" id="aboutPage">
+
+            <div class="container about-section">
+
+                <div class="page-heading">
+                    <p>ABOUT US</p>
+                    <h1>About ShopEasy</h1>
+                </div>
+
+                <div class="about-card">
+
+                    <h2>Simple Shopping Experience</h2>
+
+                    <p>
+                        ShopEasy is a demonstration e-commerce
+                        application created using modern HTML5,
+                        CSS3 and JavaScript.
+                    </p>
+
+                    <p>
+                        This project demonstrates responsive design,
+                        dynamic product rendering, client-side routing,
+                        searching, filtering and shopping cart
+                        functionality.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT PAGE -->
+        <section class="page hidden" id="contactPage">
+
+            <div class="container contact-section">
+
+                <div class="page-heading">
+                    <p>GET IN TOUCH</p>
+                    <h1>Contact Us</h1>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        required
+                        placeholder="Enter your name"
+                    >
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                        placeholder="Enter your email"
+                    >
+
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        rows="5"
+                        required
+                        placeholder="Enter your message"
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Send Message
+                    </button>
+
+                    <p id="formMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
     </main>
+
+
+    <!-- CART MODAL -->
+    <div
+        class="cart-modal hidden"
+        id="cartModal"
+        aria-hidden="true"
+    >
+
+        <div class="cart-box">
+
+            <button
+                class="close-button"
+                id="closeCart"
+                type="button"
+            >
+                ×
+            </button>
+
+            <h2>Your Cart</h2>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-total">
+                <strong>Total:</strong>
+                <span id="cartTotal">$0.00</span>
+            </div>
+
+            <button
+                class="primary-button checkout-button"
+                id="checkoutButton"
+                type="button"
+            >
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <h2>ShopEasy</h2>
+                <p>Your simple online shopping experience.</p>
+            </div>
+
+            <div>
+                <p>© 2026 ShopEasy</p>
+                <p>Built with HTML, CSS & JavaScript</p>
+            </div>
+
+        </div>
+
+    </footer>
+
 
     <script src="script.js"></script>
 
