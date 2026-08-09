@@ -4,15 +4,14 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 ```
-<title>Vatsala S Pujar | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-    content="Personal portfolio of Vatsala S Pujar showcasing skills, projects and education.">
+    content="JavaScript To-Do List application with CRUD operations and local storage">
 
-<meta name="author" content="Vatsala S Pujar">
+<title>Task 3 - To-Do List</title>
 
 <link rel="stylesheet" href="style.css">
 ```
@@ -21,158 +20,104 @@
 
 <body>
 
-<header class="site-header">
-
 ```
-<div class="container header-container">
+<main class="app">
 
-    <a href="index.html" class="logo">
-        Vatsala S Pujar
-    </a>
+    <section class="todo-container" aria-labelledby="app-title">
 
-    <nav aria-label="Main navigation">
+        <header class="app-header">
 
-        <ul class="nav-list">
-
-            <li>
-                <a href="index.html" aria-current="page">Home</a>
-            </li>
-
-            <li>
-                <a href="about.html">About</a>
-            </li>
-
-            <li>
-                <a href="projects.html">Projects</a>
-            </li>
-
-            <li>
-                <a href="contact.html">Contact</a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-    <button
-        class="theme-toggle"
-        id="themeToggle"
-        type="button"
-        aria-label="Toggle dark mode">
-        🌙
-    </button>
-
-</div>
-```
-
-</header>
-
-<main>
-
-```
-<section class="hero">
-
-    <div class="container hero-grid">
-
-        <div class="hero-content">
-
-            <p class="intro">Hello, I'm</p>
-
-            <h1>Vatsala S Pujar</h1>
-
-            <p class="hero-text">
-                Electrical and Electronics Engineering student
-                interested in programming, web development,
-                embedded systems and modern technology.
+            <p class="subtitle">
+                JAVASCRIPT LOGIC & STATE MANAGEMENT
             </p>
 
-            <div class="hero-buttons">
+            <h1 id="app-title">
+                My To-Do List
+            </h1>
 
-                <a href="projects.html" class="button">
-                    View Projects
-                </a>
-
-                <a href="contact.html" class="button secondary-button">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="about-preview">
-
-    <div class="container two-column">
-
-        <div>
-            <p class="section-label">ABOUT ME</p>
-            <h2>Building skills through technology</h2>
-        </div>
-
-        <div>
-            <p>
-                I am an engineering student passionate about
-                developing technical skills in programming,
-                web development, embedded systems and electrical
-                engineering.
+            <p class="description">
+                Organize your tasks and stay productive.
             </p>
 
-            <a href="about.html" class="text-link">
-                Learn More →
-            </a>
-        </div>
-
-    </div>
-
-</section>
+        </header>
 
 
-<section class="skills">
+        <form class="todo-form" id="todoForm">
 
-    <div class="container">
+            <label for="todoInput" class="visually-hidden">
+                Enter a task
+            </label>
 
-        <p class="section-label">MY SKILLS</p>
+            <input
+                type="text"
+                id="todoInput"
+                placeholder="Enter a new task..."
+                autocomplete="off"
+                required
+            >
 
-        <h2>Technical Skills</h2>
+            <button type="submit">
+                Add Task
+            </button>
 
-        <ul class="skills-list">
+        </form>
 
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>C Programming</li>
-            <li>Python</li>
-            <li>Git & GitHub</li>
-            <li>Embedded Systems</li>
 
+        <nav class="filters" aria-label="Task filters">
+
+            <button
+                type="button"
+                class="filter-btn active"
+                data-filter="all">
+                All
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="active">
+                Active
+            </button>
+
+            <button
+                type="button"
+                class="filter-btn"
+                data-filter="completed">
+                Completed
+            </button>
+
+        </nav>
+
+
+        <ul
+            class="todo-list"
+            id="todoList"
+            aria-live="polite">
         </ul>
 
-    </div>
 
-</section>
-```
+        <footer class="todo-footer">
+
+            <span id="taskCount">
+                0 tasks remaining
+            </span>
+
+            <button
+                type="button"
+                id="clearCompleted">
+                Clear Completed
+            </button>
+
+        </footer>
+
+    </section>
 
 </main>
 
-<footer class="site-footer">
-
-```
-<div class="container">
-
-    <p>
-        &copy; 2026 Vatsala S Pujar. All rights reserved.
-    </p>
-
-</div>
-```
-
-</footer>
 
 <script src="script.js"></script>
+```
 
 </body>
+
 </html>
